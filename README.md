@@ -1,7 +1,7 @@
 # Freecart
 
 무료 오픈소스 쇼핑몰/커뮤니티 솔루션
-
+ 
 ## 기술 스택
 
 - **Framework**: Next.js 14 (App Router)
